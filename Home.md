@@ -1,4 +1,4 @@
 Welcome to the study wiki!
 
 
-* [[C언어]]
+* [[Java의 정석]]
